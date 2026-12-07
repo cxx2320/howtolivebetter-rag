@@ -85,7 +85,7 @@ python3 -m venv .venv
 
 ```bash
 ollama pull bge-m3          # 嵌入模型，必装（1024 维）
-ollama pull qwen2.5:7b      # 仅本地生成需要；内存紧张可换 qwen2.5:3b
+ollama pull qwen2.5:7b      # 仅本地生成需要；内存紧张可换 qwen2.5:3b(可不执行，可以用线上deepseek llm)
 ollama list
 ```
 
