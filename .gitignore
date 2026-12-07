@@ -1,0 +1,19 @@
+# 虚拟环境
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# 运行时生成的数据（chroma_data/ 是数据库本体，按需备份）
+chroma_data/
+howtolivebetter_data/
+
+# 本地临时文件
+.tmp/
+.pytest_*/
+.env
+.write_probe.txt
